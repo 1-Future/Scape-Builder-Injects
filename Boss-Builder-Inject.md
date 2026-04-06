@@ -158,6 +158,15 @@ Leave gaps in the attack cycle where an observant player can sneak in a cheeky a
 ### 11. Strategic Plurality (The Community Argument Test)
 The boss is perfectly designed when the community argues about the best strategy and nobody wins. Melee method is faster but riskier. Ranged method is safer but drains supplies. Hybrid switch is optimal but one mistake kills you. If there's ONE clearly best method, the boss is solved — the puzzle is dead. People still kill it but engagement is gone. Multiple viable strategies with genuine tradeoffs means the player makes meaningful choices on kill 500, not just kill 1. And the arguing itself is free engagement — the boss lives in people's heads outside the game. Design so there's no single wiki-approved answer. Design so the comments section fights about it.
 
+### 12. Dynamic Safe Zones Over Static Safe Spots
+Pillars and LoS blockers are great. But if "stand on tile (3,7)" is always the answer, the spatial puzzle is solved on attempt one. Safe zones should shift based on what's alive, what adds have stacked where, and what phase the boss is in. Monster stacking on pillars is engaging BECAUSE it changes the safe tile math — the pillar that was your safe spot is now where three adds are standing. Design so the safe zone is a function of the current fight state, not a fixed coordinate.
+
+### 13. Movement Disruption Creates Emergent Problems
+Mechanics that interrupt planned movement — tornadoes that chase, webs that freeze you mid-path, ground hazards that appear under you — are elite design because they break your plan on the fly. You had a path to the safe tile. Now there's a web on it. The player who can adapt their pathing in real time is the player who survives. These mechanics turn every movement decision into a risk assessment: "is this path still going to be clear when I get there?"
+
+### 14. Buff Both Sides, Never Just Punish the Player
+Difficulty modifiers that restrict the player feel bad. "40% less HP" takes something away. "Enemies hit twice as hard but you deal twice as much damage" hands you a loaded gun. Same difficulty increase, completely different psychology. Restriction makes the player feel handicapped. Mutual escalation makes the player feel powerful AND in danger. Players want to feel like a glass cannon, not a nerfed version of themselves. Always prefer "more chaos for everyone" over "less capability for you." The best modifiers make the player MORE dangerous alongside the enemies — the fight gets wilder, not smaller.
+
 ---
 
 ## The Pacing Heartbeat
