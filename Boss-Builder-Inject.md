@@ -152,6 +152,22 @@ Same boss mechanics, different constraints each attempt. Modifier systems, arena
 ### 9. Mastery Gradient Over Binary Pass/Fail
 First clear and 100th clear should feel different. Damage taken, time, resource efficiency, timing precision. Always room to do it cleaner.
 
+### 10. Reward Fight-Reading With Exploitable Windows
+Leave gaps in the attack cycle where an observant player can sneak in a cheeky action — a brew between two attacks, a weapon switch during a phase transition, an extra hit before the AoE fires. Most of these windows should be REAL and reward the player for reading the fight at a deeper level than required. A few can be traps that punish greed. But if every opening is a trap, players stop looking and just execute a script. The ratio matters: mostly reward, occasionally punish. The uncertainty — "can I get away with this?" — keeps players reading the fight instead of autopiloting. If there are no exploitable windows at all, it's choreography, not combat.
+
+### 11. Strategic Plurality (The Community Argument Test)
+The boss is perfectly designed when the community argues about the best strategy and nobody wins. Melee method is faster but riskier. Ranged method is safer but drains supplies. Hybrid switch is optimal but one mistake kills you. If there's ONE clearly best method, the boss is solved — the puzzle is dead. People still kill it but engagement is gone. Multiple viable strategies with genuine tradeoffs means the player makes meaningful choices on kill 500, not just kill 1. And the arguing itself is free engagement — the boss lives in people's heads outside the game. Design so there's no single wiki-approved answer. Design so the comments section fights about it.
+
+---
+
+## The Pacing Heartbeat
+
+Not every tick should matter equally. If every single tick is life-or-death, it's exhausting, not fun. The rhythm is: coast, coast, coast, DECIDE, coast, DECIDE DECIDE, coast, panic, recover, coast. Low-stakes ticks are the breathing room between the ticks that matter. That alternation IS the pacing.
+
+Good decisions stack — three clean ticks and you're cruising, full HP, boss melting, prayer on point. Bad decisions stack — three mistakes and you're panic eating with no prayer points while adds pile up. Same player, same boss, same gear. The fight diverged based on a few ticks. That divergence is the game.
+
+Sometimes the decision genuinely doesn't matter. Both choices were fine, or both were equally bad. That ambiguity under pressure is what makes it feel real. The player can't always know if they made the right call. They just make A call and live with the cascade.
+
 ---
 
 ## Anti-Patterns
