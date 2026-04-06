@@ -179,7 +179,7 @@ Longer does not mean harder. A boss with 5000 HP that takes 20 minutes to kill w
 
 Long fights are justified ONLY when the length itself is the challenge — when fatigue, supply drain, and sustained concentration are part of the puzzle. A 90-minute run where one lapse in focus on minute 87 kills you and sends you back to minute 1 is brutal because the length creates the pressure. You're not repeating a solved puzzle — you're trying to maintain perfect execution under mounting fatigue with dwindling supplies and no checkpoint. The duration is load-bearing.
 
-The test: if you could cut the fight in half and the player would face the same decisions with the same difficulty, it's too long. If cutting it in half would remove the supply pressure, the fatigue factor, and the "I can't afford a single mistake this late" tension — the length is earned.
+The test: **every minute of the fight should matter because of the minutes before it.** Supplies used early affect what's available late. A mistake on minute 5 that cost a pillar changes what's possible on minute 15. Minute 87 is harder BECAUSE of minutes 1-86. If a minute exists that has no relationship to what came before or what comes after — it's filler. Cut it.
 
 ---
 
