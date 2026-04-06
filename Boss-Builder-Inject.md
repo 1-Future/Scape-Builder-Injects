@@ -181,7 +181,12 @@ Long fights are justified ONLY when the length itself is the challenge — when 
 
 The test: **every minute of the fight should matter because of the minutes before it.** Supplies used early affect what's available late. A mistake on minute 5 that cost a pillar changes what's possible on minute 15. Minute 87 is harder BECAUSE of minutes 1-86. If a minute exists that has no relationship to what came before or what comes after — it's filler. Cut it.
 
-### 16. Visual Honesty
+### 16. Team Design Should Unite, Not Divide
+No MVP systems. No individual loot weighting. No mechanics that reward letting your teammate die so you get a bigger share. The score is the team's score. The loot splits evenly. The moment you incentivize selfishness inside a team activity, you've created a game where the optimal strategy is being toxic to your own group.
+
+Random party matchmaking should be viable and even rewarded — a small bonus for queuing with strangers vs a premade. This kills gatekeeping. A player who's good enough to clear with randoms is demonstrating more adaptability than someone who runs the same optimized squad every time. Both are valid, but the random queue shouldn't be punished for not having a Discord group.
+
+### 17. Visual Honesty
 The fight should be hard to solve, not hard to read. If a magic attack looks like a magic attack and a ranged attack looks like a ranged attack, the player is making decisions based on information — that's skill. If two attack styles share the same animation and the player has to memorize "attack 3 in the rotation is secretly ranged," that's a memory test disguised as a puzzle. Same with swapping established color language — if blue has meant magic for 1000 hours of gameplay and this boss uses blue for ranged, you didn't create difficulty, you created confusion. The player's instincts are now working against them. That's not clever design, it's a betrayal of visual language. Give the player clear, honest information. Make the DECISIONS hard, not the perception.
 
 ---
