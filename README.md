@@ -12,4 +12,4 @@ Feed the relevant doc(s) to your AI session before building content. Example:
 
 ## Documents
 
-- [combat-puzzles.md](combat-puzzles.md) — What makes boss fights engaging. Overlapping threats, spatial pressure, prayer contention. The framework for designing fights that are fun for humans and hard for RL.
+- [Boss-Builder-Inject.md](Boss-Builder-Inject.md) — What makes boss fights engaging. Overlapping threats, spatial pressure, prayer contention. The framework for designing fights that are fun for humans and hard for RL.
