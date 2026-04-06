@@ -164,8 +164,15 @@ Pillars and LoS blockers are great. But if "stand on tile (3,7)" is always the a
 ### 13. Movement Disruption Creates Emergent Problems
 Mechanics that interrupt planned movement — tornadoes that chase, webs that freeze you mid-path, ground hazards that appear under you — are elite design because they break your plan on the fly. You had a path to the safe tile. Now there's a web on it. The player who can adapt their pathing in real time is the player who survives. These mechanics turn every movement decision into a risk assessment: "is this path still going to be clear when I get there?"
 
-### 14. Buff Both Sides, Never Just Punish the Player
-Difficulty modifiers that restrict the player feel bad. "40% less HP" takes something away. "Enemies hit twice as hard but you deal twice as much damage" hands you a loaded gun. Same difficulty increase, completely different psychology. Restriction makes the player feel handicapped. Mutual escalation makes the player feel powerful AND in danger. Players want to feel like a glass cannon, not a nerfed version of themselves. Always prefer "more chaos for everyone" over "less capability for you." The best modifiers make the player MORE dangerous alongside the enemies — the fight gets wilder, not smaller.
+### 14. Asymmetric Escalation Over Punishment
+Never handicap the player to increase difficulty. If the boss gets 2x harder, don't nerf the player by half — raise the boss 2-3x and raise the player 1x. The player is genuinely stronger than normal. Bigger hits, faster kills, more power. But the boss outscaled them. The challenge increased because the gap widened in the boss's favor, not because the player got weaker.
+
+Three approaches to the same difficulty increase:
+- **Nerf the player** ("40% less HP") — miserable. Player feels handicapped. Smaller numbers, less agency.
+- **Buff both equally** ("2x damage both sides") — chaotic fun. Glass cannon. Wild swings.
+- **Asymmetric buff** ("player +1x, boss +2-3x") — the sweet spot. Player feels powerful, hitting 50s instead of 12s. But the boss is even MORE powerful. The fight is harder AND more exciting simultaneously.
+
+Same net difficulty. Completely different experience. The player should always feel like they're hitting harder than usual. The boss just hits even harder than that.
 
 ---
 
