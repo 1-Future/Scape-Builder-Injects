@@ -174,6 +174,13 @@ Three approaches to the same difficulty increase:
 
 Same net difficulty. Completely different experience. The player should always feel like they're hitting harder than usual. The boss just hits even harder than that.
 
+### 15. Respect the Player's Time
+Longer does not mean harder. A boss with 5000 HP that takes 20 minutes to kill with no new mechanics after minute 3 is a time scam. The player solved the puzzle in 3 minutes and then executed the known solution for 17 more. That's not difficulty, that's padding.
+
+Long fights are justified ONLY when the length itself is the challenge — when fatigue, supply drain, and sustained concentration are part of the puzzle. A 90-minute run where one lapse in focus on minute 87 kills you and sends you back to minute 1 is brutal because the length creates the pressure. You're not repeating a solved puzzle — you're trying to maintain perfect execution under mounting fatigue with dwindling supplies and no checkpoint. The duration is load-bearing.
+
+The test: if you could cut the fight in half and the player would face the same decisions with the same difficulty, it's too long. If cutting it in half would remove the supply pressure, the fatigue factor, and the "I can't afford a single mistake this late" tension — the length is earned.
+
 ---
 
 ## The Pacing Heartbeat
